@@ -33,6 +33,11 @@ Acceptance Criteria: Users will be able to perform a simulated electronic funds 
 
 Acceptance Criteria: Users would be able to search for assets based on name or abbreviation, and a form will allow them to specify the amount they would like to trade, along with which asset they are exchanging to and from. 
 
+### Creating a Watchlist
+* As a registered user, I would like to have a watchlist for crypto that I am interested in and be able to access it easily
+
+Acceptance Criteria: On the portfolio dashboard page, users would be able to see their full watchlist. When navigating to any specific crypto, they will have the option to star it to add it to the watchlist, or to un-star to perform the opposite action. Their watchlist will be the full collection of cryptocurrencies that they would like to see. 
+
 
  
 
