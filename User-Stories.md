@@ -1,3 +1,4 @@
+<!--
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to create a new account
 
@@ -9,7 +10,7 @@ Acceptance Criteria: When a user visits the website, they can click `Sign Up` an
 Acceptance Criteria: When a user visits the website, they can click `Sign In` and can enter their username and password to access their account. If there are no validation errors, they will be redirected to their home page, otherwise, error messages will be displayed to prompt the user to fix their credentials. 
 
 ### Sign out
-* As a signed-in user, I want to be able to easily sign out so that others cannot accessor make changes to my account
+* As a signed-in user, I want to be able to easily sign out so that others cannot access or make changes to my account
 
 Acceptance Criteria: While signed in, there is a `Sign Out` button accessible from every page. Upon clicking, this will end my session and make it so the account is not accessible until the correct credentials are provided again. Once the user is logged out, they will be redirected to the splash page
 
@@ -38,7 +39,26 @@ Acceptance Criteria: Users would be able to search for assets based on name or a
 
 Acceptance Criteria: On the portfolio dashboard page, users would be able to see their full watchlist. When navigating to any specific crypto, they will have the option to star it to add it to the watchlist, or to un-star to perform the opposite action. Their watchlist will be the full collection of cryptocurrencies that they would like to see. 
 
+-->
 
- 
+## Users
+* As an unregistered and unauthorized user, I want to be able to create a new account so that I can start trading crypto 
+* As an unregistered and unauthorized user, I want the ability to sign into my existing account
+* As a logged-in user, I want to be able to easily logged out so that others cannot access or make changes in my account
+* As an unregistered and unauthorized user, I would like to visit the website as a demo user, so I have access to the same features of a registered user without signing up or logging in
+
+## Portfolio & Transactions
+As a registered and logged in user...
+* I want to be able to add funds to my portfolio so that I can start trading
+* I want to be able to view my portfolio and the assets I currently own so that I can see how it is performing over time
+
+## Transactions
+As a registered and logged in user...
+* I would like to be able to buy or sell a cryptocurrency 
+
+## Watchlist
+As a registered and logged in user...
+* I want to be able to add crypto to a watchlist so that I can easily access price information and decide if I want to buy or sell
+* I want to be able to remove crypto from my watchlist when I am no longer interested in tracking it. 
 
 
