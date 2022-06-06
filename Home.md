@@ -10,3 +10,6 @@ List of features that are needed to meet the minimum viable product (MVP)
 
 ### [User Stories](https://github.com/celestewinterton/coinblock/wiki/User-Stories)
 Descriptions of how users will interact with the application along with acceptance criteria to meet the MVP features
+
+### [Wireframes](https://github.com/celestewinterton/coinblock/wiki/Wireframes)
+Coinblock will attempt to replicate the look and feel of <a href="https://www.coinbase.com/">Coinbase</a> as much as possible
