@@ -1,0 +1,1 @@
+Coinblock will be as similar to Coinbase.com as possible. The following are screenshots for reference to how the application should be designed.
