@@ -1,5 +1,3 @@
-## Users
-
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to create a new account
 
@@ -20,8 +18,6 @@ Acceptance Criteria: While signed in, there is a `Sign Out` button accessible fr
 
 Acceptance Criteria: The splash page will have a `Demo` button that allows the user to enter and access all features of the website without entering credentials.
 
-## Portfolio
-
 ### Portfolio View 
 * As a registered user, I would like to be able to view my portfolio along with what assets I currently own
 
@@ -31,6 +27,12 @@ Acceptance Criteria: Once logged in, the user will be redirected to their portfo
 * As a registered user, I would like the ability to fund my account so that I can begin trading 
 
 Acceptance Criteria: Users will be able to perform a simulated electronic funds transfer from a bank to their account and these funds will be immediately available to exchange for other assets on the platform. 
+
+### Making a Transaction
+* As a registered user, I would like to be able to find an asset, see details, and buy or sell as needed
+
+Acceptance Criteria: Users would be able to search for assets based on name or abbreviation, and a form will allow them to specify the amount they would like to trade, along with which asset they are exchanging to and from. 
+
 
  
 
