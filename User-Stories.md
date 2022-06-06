@@ -61,4 +61,8 @@ As a registered and logged in user...
 * I want to be able to add crypto to a watchlist so that I can easily access price information and decide if I want to buy or sell
 * I want to be able to remove crypto from my watchlist when I am no longer interested in tracking it. 
 
+## Search
+As a registered and logged in user...
+* I would like to be able to find a cryptocurrency I am interested in and any relevant details so that I can decide to buy/sell it. 
+* I would like the search results to include an option to add the asset to my watchlist or to buy/sell on the spot. 
 
