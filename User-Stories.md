@@ -18,7 +18,20 @@ Acceptance Criteria: While signed in, there is a `Sign Out` button accessible fr
 ### Demo User
 * As an unregistered and unauthorized user, I would like to visit the website as a demo user, so I have access to the same features of a registered user without signing up or logging in
 
-Acceptance Criteria: The splash page will have a `Try a Demo` button that allows the user to enter and access all features of the website without entering credentials.
+Acceptance Criteria: The splash page will have a `Demo` button that allows the user to enter and access all features of the website without entering credentials.
 
-## Channels 
+## Portfolio
+
+### Portfolio View 
+* As a registered user, I would like to be able to view my portfolio along with what assets I currently own
+
+Acceptance Criteria: Once logged in, the user will be redirected to their portfolio dashboard that shows a chart of their portfolio over time and a table of all the assets they own underneath. 
+
+### Add Funds to Portfolio
+* As a registered user, I would like the ability to fund my account so that I can begin trading 
+
+Acceptance Criteria: Users will be able to perform a simulated electronic funds transfer from a bank to their account and these funds will be immediately available to exchange for other assets on the platform. 
+
+ 
+
 
